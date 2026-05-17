@@ -199,6 +199,7 @@
 #### Live Services
 
 - [PoolPulse](https://poolpulse.poolpulse.workers.dev) — x402-payable DeFi execution signals API on Base. CLMM slippage, MEV scoring, routing hints for 33 Uniswap V3 + Aerodrome pools. Built with Hono + x402/hono. Pay per call ($0.001–$0.25 USDC). ([OpenAPI](https://poolpulse.poolpulse.workers.dev/openapi.json), [Examples](https://github.com/HadiFrt20/poolpulse-agent-example))
+- [Spraay Protocol](https://gateway.spraay.app) — Multi-chain x402 + MPP payment gateway with 76+ paid endpoints across 19 categories (AI inference, batch payments, DeFi, escrow, payroll, bridge, oracle, compute). 15 chains: Base, Ethereum, Arbitrum, Polygon, BNB, Avalanche, Unichain, Plasma, BOB, Solana, Bittensor, Stacks, Bitcoin, XRP Ledger, Stellar. Built with Hono + x402/MPP. Pay-per-call ($0.001–$0.10 USDC). [MCP server](https://smithery.ai/servers/Plagtech/Spraay-x402-mcp) (93 tools on Smithery) · [MPPScan](https://www.mppscan.com/server/bfe04c362908c0b65d5d7d2ef8cd53866c7412729da911dba78ef02d45e4ce05) · [Google ADK Community](https://github.com/google/adk-python-community) · [AWS Strands](https://github.com/strands-agents/tools) · [a2a-x402 scheme](https://github.com/google-agentic-commerce/a2a-x402)
 
 #### SDKs & Libraries
 
@@ -235,6 +236,7 @@
 
 - [OpenAI Agents SDK — MCP](https://openai.github.io/openai-agents-python/mcp/)
 - [Stripe MCP Server](https://docs.stripe.com/) — Stripe's MCP tools for agentic commerce
+- [Spraay x402 MCP Server](https://smithery.ai/servers/Plagtech/Spraay-x402-mcp) — 93 tools for AI agents: DeFi, batch payments, AI inference (200+ models), escrow, payroll, oracle, bridge, compute, and more via x402/MPP. Direct endpoint: `spraay-x402-mcp--plagtech.run.tools`
 
 ---
 
